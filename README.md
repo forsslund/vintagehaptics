@@ -37,7 +37,7 @@ PC. Works on Linux and Windows with the
 **Status: working.** Two Premium 1.0-class devices run this way in the lab
 today. Firmware + PCB: [vintagecontroller](https://github.com/forsslund/vintagecontroller).
 
-## Method 2 — keep the controller, open the driver (*open_phantom*)
+## Method 2 — keep the controller, open the driver (*vintagedriver*)
 
 Other devices have their **controller electronics built in** (or in an
 inseparable unit) and present a **bus protocol** instead of raw signals:
@@ -97,3 +97,10 @@ all plug into the same API and the same CHAI3D scene.
 This is (so far) a hobby effort. If you have a vintage PHANTOM in a drawer, a
 FireWire Omni to test, protocol knowledge, or just curiosity — get in touch or
 open an issue. Jonas Forsslund — jonas.forsslund@gmail.com
+
+---
+
+*PHANTOM, Omni, Geomagic, and OpenHaptics are trademarks of 3D Systems, Inc.
+Teensy is a trademark of PJRC.COM, LLC. Names are used only to identify the
+genuine devices this project interoperates with. This project is independent
+and is not affiliated with, sponsored, or endorsed by these companies.*
