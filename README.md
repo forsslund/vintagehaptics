@@ -53,6 +53,13 @@ speak their wire protocol directly**, with a reverse-engineered open **userspace
 Linux driver** and **no vendor libraries** (no `libPHANToMIO` / `libHD` /
 OpenHaptics).
 
+Power supply: if you need to replace the Power Supply Unit of the Phantom Desktop 
+I have sucessfully doing so with the following components:
+https://ee.farnell.com/xp-power/veh90ps24/external-psu-low-cost-90w/dp/1821456
+https://se.farnell.com/lumberg/sv60/plug-din-straight-6way/dp/1321478
+The pinout is: the two central pins are Not Connected, left is GND and right is 24V with peg up.
+See [desktop_psu_pinout](images/phantom_desktop_psu_pinout.jpg).
+
 **Status: working for the parallel-port devices.** The full ~1 kHz servo
 protocol (encoders in, DAC forces out, amp-enable) is decoded; a userspace
 driver reads the Desktop at ~4 kHz and the Premium 6DOF at ~2 kHz with zero
